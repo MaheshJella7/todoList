@@ -1,0 +1,26 @@
+# 📝 ToDo List (Python CLI)
+
+A simple command-line To-Do List application built using Python.  
+It allows users to add, view, and remove tasks, with persistent storage using a text file.
+
+---
+
+## 🚀 Features
+
+- 📋 View all tasks  
+- ➕ Add new tasks  
+- ❌ Remove tasks  
+- 💾 Saves tasks to a file (`tasks.txt`)  
+- 🔁 Persistent data (tasks remain after restarting program)
+
+---
+
+## 🛠️ Technologies Used
+
+- Python 3
+- File Handling
+- Basic CLI (Command Line Interface)
+
+---
+
+## 📂 Project Structure
